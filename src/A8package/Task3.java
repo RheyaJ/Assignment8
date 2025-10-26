@@ -1,6 +1,6 @@
-package concurrencydemo;
+package A8package;
 import java.util.concurrent.*;
-import static concurrencydemo.Util.log;
+import static A8package.Util.log;
 
 public class Task3 {
 

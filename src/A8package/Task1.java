@@ -1,8 +1,8 @@
-package concurrencydemo;
+package A8package;
 import java.util.*;
 import java.util.concurrent.*;
 
-import static concurrencydemo.Util.log;
+import static A8package.Util.log;
 
 public class Task1{
     public static void run() throws InterruptedException {

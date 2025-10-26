@@ -1,10 +1,10 @@
-package concurrencydemo;
+package A8package;
 
 import java.util.*;
 import java.util.concurrent.*;
 import java.util.concurrent.locks.*;
 
-import static concurrencydemo.Util.log;
+import static A8package.Util.log;
 
 public class Task2 {
 
